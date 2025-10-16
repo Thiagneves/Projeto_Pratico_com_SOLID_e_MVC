@@ -1,0 +1,36 @@
+###
+GET http://localhost:8000/products
+
+###
+POST http://localhost:8000/products/create 
+Content-Type: application/json
+
+{
+    "name": "Product 01",
+    "price": 29.99,
+}
+
+###
+POST http://localhost:8000/products/create 
+Content-Type: application/json
+
+{
+    "name": "Product 02",
+    "price": 9.99,
+}
+
+###
+POST http://localhost:8000/products/{id}/buy
+Content-Type: application/json
+
+{
+    "amount": 100
+}
+
+###
+POST http://localhost:8000/products/{id}/sell 
+Content-Type: application/json
+
+{
+    "amount": 25
+}
